@@ -1,4 +1,6 @@
-1. Complete Git setup
-2. Learn branching
-3. Practice merge
-4. Push repository to GitHub
+ Complete Git setup
+ Learn branching
+ Practice merge
+ Push repository to GitHub
+ Practice git restore
+ Learn git log graph
